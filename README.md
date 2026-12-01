@@ -17,9 +17,8 @@ in this repository is an offer, a solicitation, or investment advice.
 
 ---
 
-## Work samples
 
-### 1. Fourthstone Opportunity Fund: Hedge Fund Research Report
+### 1. Hedge Fund Research Report
 
 **Manager and fund:** Fourthstone LLC, Fourthstone Opportunity Fund (long/short
 opportunistic bank equity) · **Data as of:** 31 July 2026 · **Length:** 20 pages ·
