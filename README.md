@@ -12,7 +12,7 @@
 This repository holds my investment research work samples. Each one is a finished,
 externally-formatted document.
 
-Everything here is illustrative. No sample contains non-public information, and nothing
+Everything here is illustrative. Nothing
 in this repository is an offer, a solicitation, or investment advice.
 
 ---
