@@ -20,12 +20,12 @@ in this repository is an offer, a solicitation, or investment advice.
 
 ### 1. Hedge Fund Research Report
 
-**Manager and fund:** Fourthstone LLC, Fourthstone Opportunity Fund (long/short
+**Manager and fund:** Anonymous Firm Opportunity Fund (long/short
 opportunistic bank equity) · **Data as of:** 31 July 2026 · **Length:** 20 pages ·
 **Format:** PDF, built with ReportLab
 
-A full initiation-style research report on a $1bn St. Louis bank equity manager, written
+A full initiation-style research report on a $1bn domestic bank equity manager, written
 for an asset allocator. The report recommends a 2% portfolio
-allocation within a 40% public-equity sleeve, and defends that recommendation with analysis of the investment manager, their investment strategy, and investment performance. 
+allocation within a 40% public-equity sleeve, and defends that recommendation with analysis of the investment manager, their investment strategy, and investment performance. Firm and employee identities are anonymized per request. 
 
-**Deliverable:** [Fund_Report_Fourthstone.pdf](Fund_Report_Fourthstone.pdf) · 20 pages, 1.5 MB
+**Deliverable:** [Fund_Report.pdf](Fund_Report.pdf) · 20 pages, 1.5 MB
